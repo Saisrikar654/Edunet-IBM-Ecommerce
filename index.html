@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Showcase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <div class="logo">PS</div>
+    <div class="nav-links">
+      <a href="index.html">Products</a>
+      <a href="cart.html">Cart <span id="cart-count">0</span></a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Product Showcase</h1>
+    <p>Shop the latest and best products curated just for you.</p>
+  </header>
+
+  <main>
+    <section id="product-grid" class="grid"></section>
+  </main>
+
+  <!-- Modal -->
+  <div id="product-modal" class="modal hidden">
+    <div class="modal-content">
+      <span id="modal-close">&times;</span>
+      <img id="modal-img" src="" alt="Product"/>
+      <h2 id="modal-title"></h2>
+      <p id="modal-desc"></p>
+      <p class="price" id="modal-price"></p>
+      <button id="add-to-cart-btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+  <script src="cart.js"></script>
+</body>
+</html>
